@@ -1,0 +1,5 @@
+study,model,accuracy_pct,f1_pct,protocol,url
+"Hady et al. (2020), IEEE Access",ANN and others,not given in text (figures),not reported,"80:20 split; 10-fold CV on training part; SMOTE on training part; ANN test AUC 92.98%",https://scispace.com/pdf/intrusion-detection-system-for-healthcare-systems-using-344dxz3wc0.pdf
+"Xu et al. (2023), Electronics",XGBoost with feature selection and tuning,98.90 (multiclass),98.88,"80:20 split; identifier removal not mentioned; SMOTE described",https://www.mdpi.com/2079-9292/12/20/4289
+"Alsolami et al. (2024), Sensors",Stacking ensemble,98.88,98.90,"80:20 split; identifier removal not mentioned; random over-sampling; feature selection then PCA",https://pmc.ncbi.nlm.nih.gov/articles/PMC11435473/
+"Lui et al. (2025), arXiv preprint",XGBoost (multiclass),not given,"per class: normal 99, alteration 99, spoofing 81","80:20 split; source MAC removed; source port kept; no resampling described",https://arxiv.org/pdf/2506.17329

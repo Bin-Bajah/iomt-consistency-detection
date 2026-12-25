@@ -1,0 +1,47 @@
+feature,mean_abs_shap,group
+Flgs_e,1.1040207732942324,network
+Temp,0.7840040906794428,biometric
+DIntPkt,0.703050901846226,network
+DstJitter,0.5960235829162681,network
+Pulse_Rate,0.3909955130282495,biometric
+SrcJitter,0.2906858162360698,network
+Resp_Rate,0.28573184981330135,biometric
+r_Pulse_Rate,0.2697481279283341,consistency
+Flgs_M,0.23078011005673066,network
+r_SpO2,0.2213073893006261,consistency
+r_ST,0.1904854705239835,consistency
+r_Temp,0.1904087686814511,consistency
+r_DIA,0.18388110409856995,consistency
+r_Resp_Rate,0.1829865152652193,consistency
+r_Heart_rate,0.18037902544246145,consistency
+r_SYS,0.16995829809793975,consistency
+ST,0.1610154365260209,biometric
+Heart_rate,0.15937812076330307,biometric
+SpO2,0.1476790371620835,biometric
+r_max,0.13987521488947255,consistency
+SrcLoad,0.12024867838350761,network
+DstLoad,0.1193573440538965,network
+r_mean,0.11410397472470211,consistency
+SYS,0.09705709961024371,biometric
+SIntPkt,0.09580038596031852,network
+DIA,0.09531459290653962,biometric
+Dur,0.08788052917683702,network
+Load,0.06401767095387116,network
+Rate,0.04024388072016499,network
+Flgs_eR,0.022785833423421824,network
+pLoss,0.00273665855697183,network
+Loss,0.0021523043048735408,network
+SrcBytes,0.0011438036448263033,network
+DstBytes,0.001140033528705351,network
+TotPkts,0.0006472286310001149,network
+TotBytes,0.00047541457958698736,network
+pSrcLoss,0.0002670118520718446,network
+Flgs_M *,0.0,network
+SIntPktAct,0.0,network
+Flgs_M d,0.0,network
+Flgs_MR,0.0,network
+Flgs_e s,0.0,network
+pDstLoss,0.0,network
+sMaxPktSz,0.0,network
+dMaxPktSz,0.0,network
+sMinPktSz,0.0,network

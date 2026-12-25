@@ -1,0 +1,37 @@
+model,setup,records,modality,share
+XGBoost,S3,All records,network,0.46771840276896
+XGBoost,S3,All records,biometric,0.2848069189071529
+XGBoost,S3,All records,consistency,0.24747467832388714
+XGBoost,S3,Spoofing,network,0.45416284023005654
+XGBoost,S3,Spoofing,biometric,0.27897901065519104
+XGBoost,S3,Spoofing,consistency,0.2668581491147525
+XGBoost,S3,Data Alteration,network,0.7686308161919713
+XGBoost,S3,Data Alteration,biometric,0.12382369783188944
+XGBoost,S3,Data Alteration,consistency,0.1075454859761394
+XGBoost,S2,All records,network,0.6185007532830209
+XGBoost,S2,All records,biometric,0.38149924671697893
+XGBoost,S2,All records,consistency,0.0
+XGBoost,S2,Spoofing,network,0.62819964248698
+XGBoost,S2,Spoofing,biometric,0.37180035751301976
+XGBoost,S2,Spoofing,consistency,0.0
+XGBoost,S2,Data Alteration,network,0.8342263810255014
+XGBoost,S2,Data Alteration,biometric,0.16577361897449835
+XGBoost,S2,Data Alteration,consistency,0.0
+RandomForest,S3,All records,network,0.6983620974902509
+RandomForest,S3,All records,biometric,0.1333924203709082
+RandomForest,S3,All records,consistency,0.1682454821388412
+RandomForest,S3,Spoofing,network,0.6356216172172454
+RandomForest,S3,Spoofing,biometric,0.16829499193428016
+RandomForest,S3,Spoofing,consistency,0.19608339084847443
+RandomForest,S3,Data Alteration,network,0.9069230323081868
+RandomForest,S3,Data Alteration,biometric,0.03942504885182647
+RandomForest,S3,Data Alteration,consistency,0.0536519188399869
+RandomForest,S2,All records,network,0.791539441194558
+RandomForest,S2,All records,biometric,0.208460558805442
+RandomForest,S2,All records,consistency,0.0
+RandomForest,S2,Spoofing,network,0.7541189828859794
+RandomForest,S2,Spoofing,biometric,0.2458810171140206
+RandomForest,S2,Spoofing,consistency,0.0
+RandomForest,S2,Data Alteration,network,0.9421057680322228
+RandomForest,S2,Data Alteration,biometric,0.057894231967776905
+RandomForest,S2,Data Alteration,consistency,0.0

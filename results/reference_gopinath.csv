@@ -1,0 +1,6 @@
+model,accuracy_pct,precision_pct,recall_pct,f1_pct
+SVM (RBF),91.35,91,91,90
+SVM (polynomial),87.35,89,87,82
+XGBoost,93.29,95,94,94
+XGBoost pipeline,86.33,81,86,82
+Ensemble (SVM + XGBoost),94.29,95,94,94

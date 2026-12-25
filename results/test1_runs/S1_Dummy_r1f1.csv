@@ -1,0 +1,2 @@
+setup,classifier,repeat,fold,attack_recall,normal_recall,false_alarm_rate,precision,f1_attack,f1_macro,mcc,pr_auc,roc_auc,accuracy,tn,fp,fn,tp,recall_spoofing,recall_alteration
+S1,Dummy,1,1,0.0,1.0,0.0,0.0,0.0,0.46657950645530316,0.0,0.1253063725490196,0.5,0.8746936274509803,2855,0,409,0,0.0,0.0

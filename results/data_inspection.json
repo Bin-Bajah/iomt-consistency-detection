@@ -1,0 +1,67 @@
+{
+  "sha256": "8359da96154fa60247df9d75e52d232077acb9886c09c36de2a0aaaee6cf2c25",
+  "rows_raw": 16318,
+  "columns": 45,
+  "missing_values": 0,
+  "infinite_values": 0,
+  "exact_duplicate_rows_raw": 0,
+  "non_numeric_Sport": {
+    "dircproxy": 1,
+    "fido": 1,
+    "tfido": 1
+  },
+  "biometric_zero_readings": {
+    "Temp": 0,
+    "SpO2": 2,
+    "Pulse_Rate": 2,
+    "SYS": 36,
+    "DIA": 36,
+    "Heart_rate": 3,
+    "Resp_Rate": 869,
+    "ST": 170
+  },
+  "negative_ST": 124,
+  "constant_network_columns_dropped": [
+    "Dir",
+    "SrcGap",
+    "DstGap",
+    "DIntPktAct",
+    "dMinPktSz",
+    "Trans"
+  ],
+  "duplicates_removed_after_identifier_removal": 0,
+  "duplicates_removed_by_category": {},
+  "conflicting_duplicate_rows": 0,
+  "rows_final": 16318,
+  "class_distribution_final": {
+    "normal": 14272,
+    "Spoofing": 1124,
+    "Data Alteration": 922
+  },
+  "network_columns_used": [
+    "Flgs",
+    "SrcBytes",
+    "DstBytes",
+    "SrcLoad",
+    "DstLoad",
+    "SIntPkt",
+    "DIntPkt",
+    "SIntPktAct",
+    "SrcJitter",
+    "DstJitter",
+    "sMaxPktSz",
+    "dMaxPktSz",
+    "sMinPktSz",
+    "Dur",
+    "TotPkts",
+    "TotBytes",
+    "Load",
+    "Loss",
+    "pLoss",
+    "pSrcLoss",
+    "pDstLoss",
+    "Rate"
+  ],
+  "source": "Official WUSTL EHMS page",
+  "download_date": "2026-12-24"
+}

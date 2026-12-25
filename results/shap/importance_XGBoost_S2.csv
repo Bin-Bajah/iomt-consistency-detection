@@ -1,0 +1,37 @@
+feature,mean_abs_shap,group
+Flgs_e,1.1907553830148543,network
+Temp,0.9759502305472612,biometric
+DstJitter,0.7653396595390072,network
+DIntPkt,0.7197421076436235,network
+SrcJitter,0.5530568063282899,network
+Pulse_Rate,0.4027409016152088,biometric
+Resp_Rate,0.3792581132644463,biometric
+DstLoad,0.24879193140181208,network
+ST,0.23551398863897244,biometric
+Heart_rate,0.2347385148494127,biometric
+SrcLoad,0.22506776015965607,network
+Load,0.16887208091929756,network
+SpO2,0.167856459078021,biometric
+SYS,0.16446009153514707,biometric
+Flgs_M,0.14622835518085933,network
+SIntPkt,0.1300235371409174,network
+DIA,0.12970204138464894,biometric
+Dur,0.10977835546024205,network
+Rate,0.07998103608411643,network
+Flgs_eR,0.015525762712061752,network
+Loss,0.002988930147144414,network
+pLoss,0.002363435867935842,network
+DstBytes,0.0014055491441431554,network
+SrcBytes,0.0008153518697092297,network
+pSrcLoss,0.0003575709650703917,network
+TotBytes,0.00022002978487106216,network
+TotPkts,0.00017152776298148153,network
+Flgs_M *,0.0,network
+Flgs_MR,0.0,network
+Flgs_M d,0.0,network
+sMinPktSz,0.0,network
+SIntPktAct,0.0,network
+Flgs_e s,0.0,network
+dMaxPktSz,0.0,network
+sMaxPktSz,0.0,network
+pDstLoss,0.0,network

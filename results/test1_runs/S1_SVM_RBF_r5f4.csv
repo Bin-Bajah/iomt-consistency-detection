@@ -1,0 +1,2 @@
+setup,classifier,repeat,fold,attack_recall,normal_recall,false_alarm_rate,precision,f1_attack,f1_macro,mcc,pr_auc,roc_auc,accuracy,tn,fp,fn,tp,recall_spoofing,recall_alteration
+S1,SVM_RBF,5,4,0.4792176039119804,0.9985984583041345,0.001401541695865452,0.98,0.6436781609195402,0.8035020853609025,0.6595699895547922,0.6039470141036911,0.745416290437819,0.9334967821023598,2850,4,213,196,0.1125,1.0

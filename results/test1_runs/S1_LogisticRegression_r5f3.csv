@@ -1,0 +1,2 @@
+setup,classifier,repeat,fold,attack_recall,normal_recall,false_alarm_rate,precision,f1_attack,f1_macro,mcc,pr_auc,roc_auc,accuracy,tn,fp,fn,tp,recall_spoofing,recall_alteration
+S1,LogisticRegression,5,3,0.5048780487804878,0.98843728100911,0.011562718990889979,0.8625,0.6369230769230769,0.7983866830685477,0.6263931645253912,0.6568268506434705,0.837965542584648,0.9276960784313726,2821,33,203,207,0.125,1.0
