@@ -47,3 +47,10 @@ pipe = make_pipeline("S3", "XGBoost", network).fit(df.iloc[tr][cols], shuffled)
 mcc = matthews_corrcoef(df.iloc[te][TARGET], pipe.predict(df.iloc[te][cols]))
 print(f"shuffled-label MCC on test fold: {mcc:.4f}")
 assert abs(mcc) < 0.05, "possible leakage"
+
+# save the two figures quoted in the report
+import json
+from config import RESULTS
+(RESULTS / "extra_checks.json").write_text(json.dumps({
+    "shuffled_label_mcc": round(float(mcc), 4),
+    "identical_biometrics_share": round(float((df[BIOMETRIC] == df[BIOMETRIC].shift()).all(axis=1).mean()), 4)}, indent=2))
