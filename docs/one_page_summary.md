@@ -15,10 +15,11 @@ title: Implementation and Findings Summary
 
 **Findings.**
 
-1. The consistency features did not improve on S2. S3 was significantly worse with XGBoost (MCC difference -0.024, Holm p = .022) and not significantly different with Random Forest (+0.019, p = .140).
-2. Network features do not predict vital signs on this dataset (R² about zero), so the premise behind the features is not supported.
-3. Data Alteration is detected almost always; Spoofing is the difficult attack.
-4. Keeping identifiers gives a perfect but meaningless (LEAKY) score.
-5. Consistency features made XGBoost slower (0.007 to 0.090 ms per record in a batch).
+1. Main method: the consistency features gave no significant improvement on S2. With XGBoost S3 was lower (MCC difference -0.024, Holm p = .022), a drop that appears to depend on how residuals are computed; Random Forest was not significantly different (+0.019, Holm p = .140).
+2. Added check (all residuals computed alike, run after the main results): XGBoost S3 matched S2 (+0.003); Random Forest (+0.052) and SVM (+0.023) improved significantly; Logistic Regression was lower (-0.028). No version was significantly better than XGBoost S2.
+3. Network features do not predict vital signs on this dataset (R² about zero), so the premise behind the features is not supported.
+4. Data Alteration is detected almost always; Spoofing is the difficult attack.
+5. Keeping identifiers gives a perfect but meaningless (LEAKY) score.
+6. Consistency features made XGBoost slower (0.007 to 0.090 ms per record in a batch).
 
 **Limitations.** One testbed, two attack types, and sequential records that random folds can split between training and testing.

@@ -1,0 +1,4 @@
+mode N: unit tests passed
+mode NB: unit tests passed
+generator was fitted on training rows only: 13054 rows
+shuffled-label MCC on test fold: -0.0151

@@ -22,9 +22,10 @@ https://research.engineering.wustl.edu/~jain/ehms/index.html and put it in the `
 | 1 | `python stage1_prepare.py` | cleaning, inspection, saved folds |
 | 2 | `python test_consistency.py` then `python stage2_consistency.py` | leakage checks, R², residual plots |
 | 3 | `python run_test1.py 0 1` then `python summarise_test1.py` | Test 1 (several hours) |
-| 4 | `python stage4_shap.py 0 1`, `python stage4_timing.py`, `python stage4_analyse.py` | SHAP and timing |
+| 4 | `python stage4_shap.py 0 1`, set `$env:OMP_NUM_THREADS=1`, `python stage4_timing.py`, `python stage4_analyse.py` | SHAP and timing |
 | 5 | `python stage5_stats.py`, `python stage5_leaky.py`, `python stage5_test2.py 0 1`, `python stage5_collect.py` | statistics, leakage demo, Test 2 |
 | check | `python sensitivity_matched.py` | added check: XGBoost with all residuals computed alike |
+| check | `python sensitivity_matched_all.py 0 1`, `python matched_stats.py`, `python investigate_s4.py` | matched check for all classifiers, S4 investigation |
 
 Use the Python inside `.venv`. Finished runs are skipped, so an interrupted run can be restarted.
 

@@ -32,6 +32,9 @@ title: Experimental Settings, Seeds, Preprocessing and Hyperparameters
 
 No hyperparameter search was run. Library versions are in requirements.txt and results/environment.json.
 
+## Added check (after the main results)
+- Matched residuals: every residual comes from one of the three fold regressors (assignment seed 42); S3 and S4, four classifiers, same 25 folds. Holm correction across the 32 tests of the check.
+
 ## Choices made where the guide did not specify
 - Early stopping is off in the regressors, so each runs the stated 200 iterations.
 - The 3-fold split for out-of-fold residuals is shuffled.
