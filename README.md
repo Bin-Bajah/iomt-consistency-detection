@@ -26,6 +26,7 @@ https://research.engineering.wustl.edu/~jain/ehms/index.html and put it in the `
 | 5 | `python stage5_stats.py`, `python stage5_leaky.py`, `python stage5_test2.py 0 1`, `python stage5_collect.py` | statistics, leakage demo, Test 2 |
 | check | `python sensitivity_matched.py` | added check: XGBoost with all residuals computed alike |
 | check | `python sensitivity_matched_all.py 0 1`, `python matched_stats.py`, `python investigate_s4.py` | matched check for all classifiers, S4 investigation |
+| check | `python residual_gap.py` | train against test residuals (median and 95th percentile) |
 
 Use the Python inside `.venv`. Finished runs are skipped, so an interrupted run can be restarted.
 
