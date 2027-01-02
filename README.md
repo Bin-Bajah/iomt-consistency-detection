@@ -11,6 +11,8 @@ Detects attacks in the WUSTL-EHMS-2020 dataset and tests whether "consistency" f
 Download `wustl-ehms-2020_with_attacks_categories.csv` from
 https://research.engineering.wustl.edu/~jain/ehms/index.html and put it in the `data` folder.
 
+Version check (2 Jan 2027): a fresh install of requirements.txt gave the same saved folds and reproduced the saved scores on 2 of the 25 folds (all four setups, all four classifiers).
+
 ## Run the application
 
     .\.venv\Scripts\python -m streamlit run app/app.py
