@@ -125,7 +125,7 @@ elif page.startswith("3"):
                                           index=["actual normal", "actual attack"],
                                           columns=["predicted normal", "predicted attack"]))
         st.subheader("Training and inference time")
-        show("timing_summary.csv", "One CPU thread, 10 repeats, on the machine described in environment.json")
+        show("timing_summary.csv")
     with live:
         st.caption("Runs one split now. SVM takes a few minutes. These numbers are not the reported results.")
         if test1:
@@ -186,7 +186,6 @@ elif page.startswith("5"):
         st.pyplot(plt.gcf(), clear_figure=True)
 
 elif page.startswith("6"):
-    st.write("Corrected resampled t-test (Nadeau and Bengio, 2003) with Holm correction, α = 0.05.")
     table = csv("statistical_tests.csv")
     if table is None:
         st.info("The statistical tests have not been run yet.")
@@ -201,17 +200,15 @@ elif page.startswith("7"):
     fair = runs.groupby(["setup", "classifier"])[["accuracy", "mcc", "attack_recall", "precision", "f1_attack"]].mean()
     st.dataframe(fair.round(4))
     st.subheader("Gopinath et al. (2025), a preprint")
-    show("reference_gopinath.csv", "The study does not say whether precision, recall and F1 are weighted or "
-         "attack-class values, so compare mainly on accuracy. MCC and attack recall are better measures.")
+    show("reference_gopinath.csv")
     st.subheader("Other WUSTL-EHMS-2020 studies")
-    show("literature.csv", "Protocols differ, so these values are not directly comparable.")
+    show("literature.csv")
     st.subheader("⚠️ LEAKY identifier demonstration")
-    st.error("LEAKY: identifier columns were used as inputs. These are NOT real performance results.")
     show("leaky_results.csv")
     show("leaky_top10_shap.csv")
 
 elif page.startswith("8"):
-    st.write("Best Test 1 model (XGBoost, S2), retrained on all cleaned data. For prediction only.")
+    st.write("Upload a CSV file to get a prediction for each record. Use the sample file to see the format.")
 
     @st.cache_resource(show_spinner="Training the prediction model...")
     def final_model():
